@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+.container{
+    display: flex;
+}
+
+/*Header e Footer*/
+header{
+    
+    background-color: rgb(20, 20, 20);
+    padding: 16px;
+    
+}
+
+nav{
+    width: 100%;
+    justify-content: space-around;
+    
+}
+.lista-menu{
+    align-items: center;
+    width: 200px;
+    justify-content: space-around;
+}
+.logo{
+    width: 68px;
+}
+
+.item-menu{
+    color: #fff;
+    cursor: pointer;
+}
+
+footer{
+    background-color: black;
+    padding: 32px;
+}
+
+footer p {
+    color: #fff;
+    text-align: center;
+}
+
+
+/*Index / Content / Lista*/
+
+.corpo-lista{
+    height: 100%;
+    padding: 100px 64px;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+table{
+    border-collapse: collapse;
+    border: solid 1px #ccc;
+}
+
+.head-table{
+    background-color: #ccc;
+}
+
+ td, .nome-tabela-tarefa{
+    border-bottom: solid 1px #ccc;
+    
+    padding: 8px 32px;
+    border-spacing: 0px;
+}
+
+/*ADD Create*/
+
+.boxForms{
+    flex-direction: column;
+    gap:32px;
+    align-items: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/*Show*/
+.showdiv{
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.showTitle{
+    font-weight: bold;
+    font-size: 20px;
+}
